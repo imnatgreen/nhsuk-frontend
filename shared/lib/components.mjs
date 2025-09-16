@@ -23,6 +23,7 @@ export async function load(component) {
 
   const collator = new Intl.Collator('en', {
     ignorePunctuation: true,
+    numeric: true,
     sensitivity: 'base'
   })
 
